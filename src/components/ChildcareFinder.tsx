@@ -5,6 +5,12 @@ import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import heroImage from '@/assets/childcare-hero.jpg';
+import sarahBabysitter from '@/assets/sarah-babysitter.jpg';
+import michaelNanny from '@/assets/michael-nanny.jpg';
+import daycarecenter from '@/assets/daycare-center.jpg';
+import emmaBabysitter from '@/assets/emma-babysitter.jpg';
+import davidNanny from '@/assets/david-nanny.jpg';
+import sunshineDaycare from '@/assets/sunshine-daycare.jpg';
 
 interface Caregiver {
   id: string;
@@ -28,7 +34,7 @@ const mockCaregivers: Caregiver[] = [
     id: '1',
     name: 'Sarah Johnson',
     type: 'babysitter',
-    image: 'https://images.unsplash.com/photo-1494790108755-2616b68b1f42?w=150&h=150&fit=crop&crop=face',
+    image: sarahBabysitter,
     rating: 4.9,
     reviews: 127,
     hourlyRate: 18,
@@ -44,7 +50,7 @@ const mockCaregivers: Caregiver[] = [
     id: '2',
     name: 'Michael Chen',
     type: 'nanny',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face',
+    image: michaelNanny,
     rating: 4.8,
     reviews: 89,
     hourlyRate: 25,
@@ -60,7 +66,7 @@ const mockCaregivers: Caregiver[] = [
     id: '3',
     name: 'Little Angels Daycare',
     type: 'daycare',
-    image: 'https://images.unsplash.com/photo-1587760604491-591b2c1001cd?w=150&h=150&fit=crop',
+    image: daycarecenter,
     rating: 4.7,
     reviews: 203,
     hourlyRate: 15,
@@ -76,7 +82,7 @@ const mockCaregivers: Caregiver[] = [
     id: '4',
     name: 'Emma Rodriguez',
     type: 'babysitter',
-    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face',
+    image: emmaBabysitter,
     rating: 4.9,
     reviews: 156,
     hourlyRate: 20,
@@ -92,7 +98,7 @@ const mockCaregivers: Caregiver[] = [
     id: '5',
     name: 'David Wilson',
     type: 'nanny',
-    image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face',
+    image: davidNanny,
     rating: 4.6,
     reviews: 72,
     hourlyRate: 22,
@@ -108,7 +114,7 @@ const mockCaregivers: Caregiver[] = [
     id: '6',
     name: 'Sunshine Kids Center',
     type: 'daycare',
-    image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=150&h=150&fit=crop',
+    image: sunshineDaycare,
     rating: 4.8,
     reviews: 184,
     hourlyRate: 18,
