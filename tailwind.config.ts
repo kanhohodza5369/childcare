@@ -78,11 +78,15 @@ export default {
         'gradient-hero': 'var(--gradient-hero)',
         'gradient-card': 'var(--gradient-card)',
         'gradient-trust': 'var(--gradient-trust)',
+        'gradient-warm': 'var(--gradient-warm)',
+        'gradient-success': 'var(--gradient-success)',
       },
       boxShadow: {
         'card': 'var(--shadow-card)',
         'hover': 'var(--shadow-hover)',
         'trust': 'var(--shadow-trust)',
+        'warm': 'var(--shadow-warm)',
+        'success': 'var(--shadow-success)',
       },
       transitionTimingFunction: {
         'smooth': 'var(--transition-smooth)',

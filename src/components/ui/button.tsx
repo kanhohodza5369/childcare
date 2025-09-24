@@ -9,12 +9,15 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/90",
-        destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-        outline: "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
-        secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        ghost: "hover:bg-accent hover:text-accent-foreground",
+        default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-card hover:shadow-hover transition-all duration-300",
+        destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90 shadow-card hover:shadow-hover",
+        outline: "border border-primary/20 bg-background hover:bg-primary/5 hover:text-primary hover:border-primary/40 shadow-card hover:shadow-hover transition-all duration-300",
+        secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80 shadow-card hover:shadow-hover transition-all duration-300",
+        ghost: "hover:bg-accent hover:text-accent-foreground transition-all duration-300",
         link: "text-primary underline-offset-4 hover:underline",
+        warm: "bg-gradient-warm text-white hover:shadow-warm transition-all duration-300",
+        success: "bg-success text-success-foreground hover:bg-success/90 shadow-success hover:shadow-hover transition-all duration-300",
+        trust: "bg-gradient-trust text-white shadow-trust hover:shadow-hover transition-all duration-300",
       },
       size: {
         default: "h-10 px-4 py-2",
