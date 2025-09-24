@@ -17,17 +17,17 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 20 25% 12%;
 
-    --primary: 200 85% 55%;
+    --primary: 12 98% 44%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 320 25% 96%;
-    --secondary-foreground: 320 25% 15%;
+    --secondary: 25 95% 95%;
+    --secondary-foreground: 12 98% 20%;
 
     --muted: 240 15% 96%;
     --muted-foreground: 240 10% 45%;
 
-    --accent: 280 35% 95%;
-    --accent-foreground: 280 35% 25%;
+    --accent: 12 85% 92%;
+    --accent-foreground: 12 98% 25%;
 
     --success: 155 65% 50%;
     --success-foreground: 0 0% 100%;
@@ -46,22 +46,22 @@ All colors MUST be HSL.
 
     --border: 240 15% 88%;
     --input: 240 15% 90%;
-    --ring: 200 85% 55%;
+    --ring: 12 98% 44%;
 
     --radius: 0.75rem;
 
     /* Enhanced Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(200 85% 55%), hsl(280 60% 65%), hsl(155 65% 50%));
-    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(240 15% 98%));
-    --gradient-trust: linear-gradient(135deg, hsl(190 85% 55%), hsl(200 85% 65%));
-    --gradient-warm: linear-gradient(135deg, hsl(35 85% 60%), hsl(320 45% 75%));
+    --gradient-hero: linear-gradient(135deg, hsl(12 98% 44%), hsl(25 85% 55%), hsl(155 65% 50%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(25 25% 98%));
+    --gradient-trust: linear-gradient(135deg, hsl(12 98% 44%), hsl(25 85% 55%));
+    --gradient-warm: linear-gradient(135deg, hsl(12 98% 44%), hsl(25 95% 65%));
     --gradient-success: linear-gradient(135deg, hsl(155 65% 50%), hsl(170 60% 55%));
     
     /* Enhanced Shadows */
     --shadow-card: 0 6px 25px -5px hsl(200 25% 85% / 0.2), 0 2px 8px -2px hsl(200 25% 75% / 0.1);
     --shadow-hover: 0 12px 40px -8px hsl(200 25% 80% / 0.3), 0 4px 16px -4px hsl(200 25% 70% / 0.2);
-    --shadow-trust: 0 0 25px hsl(190 85% 55% / 0.25), 0 0 50px hsl(190 85% 55% / 0.15);
-    --shadow-warm: 0 8px 32px -6px hsl(35 85% 60% / 0.25);
+    --shadow-trust: 0 0 25px hsl(12 98% 44% / 0.25), 0 0 50px hsl(12 98% 44% / 0.15);
+    --shadow-warm: 0 8px 32px -6px hsl(12 98% 44% / 0.25);
     --shadow-success: 0 6px 20px -4px hsl(155 65% 50% / 0.3);
     
     /* Animations */
@@ -95,8 +95,8 @@ All colors MUST be HSL.
     --popover: 220 25% 10%;
     --popover-foreground: 240 10% 95%;
 
-    --primary: 200 85% 65%;
-    --primary-foreground: 220 25% 8%;
+    --primary: 12 98% 55%;
+    --primary-foreground: 0 0% 100%;
 
     --secondary: 320 15% 18%;
     --secondary-foreground: 240 10% 95%;
@@ -124,7 +124,7 @@ All colors MUST be HSL.
 
     --border: 240 15% 20%;
     --input: 240 15% 18%;
-    --ring: 200 85% 65%;
+    --ring: 12 98% 55%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
