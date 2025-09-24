@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Search, Star, Shield, Clock, Phone, MapPin, Heart, Baby, Users, Building } from 'lucide-react';
+import { Icon } from '@iconify/react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
@@ -159,9 +159,9 @@ const ChildcareFinder: React.FC = () => {
 
   const getTypeIcon = (type: string) => {
     switch (type) {
-      case 'babysitter': return <Baby className="w-4 h-4" />;
-      case 'nanny': return <Users className="w-4 h-4" />;
-      case 'daycare': return <Building className="w-4 h-4" />;
+      case 'babysitter': return <Icon icon="mdi:baby-face-outline" className="w-4 h-4" />;
+      case 'nanny': return <Icon icon="mdi:account-group" className="w-4 h-4" />;
+      case 'daycare': return <Icon icon="mdi:office-building" className="w-4 h-4" />;
       default: return null;
     }
   };
@@ -198,7 +198,7 @@ const ChildcareFinder: React.FC = () => {
           {/* Search Bar */}
           <div className="relative max-w-2xl mx-auto mb-8">
             <div className="relative">
-              <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-muted-foreground w-5 h-5" />
+              <Icon icon="mdi:magnify" className="absolute left-4 top-1/2 transform -translate-y-1/2 text-muted-foreground w-5 h-5" />
               <Input
                 placeholder="Search by name, location, or specialty..."
                 value={searchTerm}
@@ -211,11 +211,11 @@ const ChildcareFinder: React.FC = () => {
           {/* Category Filters */}
           <div className="flex flex-wrap justify-center gap-4">
             {[
-              { key: 'all', label: 'All Caregivers', icon: Heart },
-              { key: 'babysitter', label: 'Babysitters', icon: Baby },
-              { key: 'nanny', label: 'Nannies', icon: Users },
-              { key: 'daycare', label: 'Daycare Centers', icon: Building }
-            ].map(({ key, label, icon: Icon }) => (
+              { key: 'all', label: 'All Caregivers', icon: 'mdi:heart' },
+              { key: 'babysitter', label: 'Babysitters', icon: 'mdi:baby-face-outline' },
+              { key: 'nanny', label: 'Nannies', icon: 'mdi:account-group' },
+              { key: 'daycare', label: 'Daycare Centers', icon: 'mdi:office-building' }
+            ].map(({ key, label, icon }) => (
               <Button
                 key={key}
                 variant={selectedType === key ? "default" : "secondary"}
@@ -223,7 +223,7 @@ const ChildcareFinder: React.FC = () => {
                 onClick={() => handleTypeFilter(key)}
                 className="gap-2 shadow-card hover:shadow-hover transition-all duration-300"
               >
-                <Icon className="w-4 h-4" />
+                <Icon icon={icon} className="w-4 h-4" />
                 {label}
               </Button>
             ))}
@@ -260,7 +260,7 @@ const ChildcareFinder: React.FC = () => {
                     {caregiver.verified && (
                       <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2">
                         <Badge className="bg-verified text-verified-foreground shadow-trust gap-1">
-                          <Shield className="w-3 h-3" />
+                          <Icon icon="mdi:shield-check" className="w-3 h-3" />
                           Verified
                         </Badge>
                       </div>
@@ -279,12 +279,12 @@ const ChildcareFinder: React.FC = () => {
                       </Badge>
                       {caregiver.available ? (
                         <Badge variant="outline" className="text-success border-success">
-                          <Clock className="w-3 h-3 mr-1" />
+                          <Icon icon="mdi:clock-check" className="w-3 h-3 mr-1" />
                           Available
                         </Badge>
                       ) : (
                         <Badge variant="outline" className="text-muted-foreground">
-                          <Clock className="w-3 h-3 mr-1" />
+                          <Icon icon="mdi:clock" className="w-3 h-3 mr-1" />
                           Busy
                         </Badge>
                       )}
@@ -293,11 +293,12 @@ const ChildcareFinder: React.FC = () => {
                     <div className="flex items-center justify-center gap-1 mb-3">
                       <div className="flex">
                         {[...Array(5)].map((_, i) => (
-                          <Star
+                          <Icon
                             key={i}
+                            icon={i < Math.floor(caregiver.rating) ? 'mdi:star' : 'mdi:star-outline'}
                             className={`w-4 h-4 ${
                               i < Math.floor(caregiver.rating)
-                                ? 'text-warning fill-warning'
+                                ? 'text-warning'
                                 : 'text-muted'
                             }`}
                           />
@@ -316,7 +317,7 @@ const ChildcareFinder: React.FC = () => {
                 <CardContent className="space-y-4">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2 text-muted-foreground">
-                      <MapPin className="w-4 h-4" />
+                      <Icon icon="mdi:map-marker" className="w-4 h-4" />
                       <span className="text-sm">{caregiver.location}</span>
                     </div>
                     <div className="text-right">
@@ -329,12 +330,12 @@ const ChildcareFinder: React.FC = () => {
 
                   <div>
                     <div className="flex items-center gap-2 mb-2">
-                      <Users className="w-4 h-4 text-muted-foreground" />
+                      <Icon icon="mdi:account-group" className="w-4 h-4 text-muted-foreground" />
                       <span className="text-sm font-medium">Experience: {caregiver.experience}</span>
                     </div>
                     {caregiver.emergencyAvailable && (
                       <div className="flex items-center gap-2 mb-2">
-                        <Phone className="w-4 h-4 text-success" />
+                        <Icon icon="mdi:phone" className="w-4 h-4 text-success" />
                         <span className="text-sm text-success font-medium">Emergency available</span>
                       </div>
                     )}
@@ -396,7 +397,7 @@ const ChildcareFinder: React.FC = () => {
           <div className="grid md:grid-cols-3 gap-8">
             <div className="space-y-4">
               <div className="w-16 h-16 bg-gradient-trust rounded-full flex items-center justify-center mx-auto shadow-trust">
-                <Shield className="w-8 h-8 text-white" />
+                <Icon icon="mdi:shield-check" className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold">Background Verified</h3>
               <p className="text-muted-foreground">
@@ -405,7 +406,7 @@ const ChildcareFinder: React.FC = () => {
             </div>
             <div className="space-y-4">
               <div className="w-16 h-16 bg-gradient-trust rounded-full flex items-center justify-center mx-auto shadow-trust">
-                <Star className="w-8 h-8 text-white" />
+                <Icon icon="mdi:star" className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold">Reviewed & Rated</h3>
               <p className="text-muted-foreground">
@@ -414,7 +415,7 @@ const ChildcareFinder: React.FC = () => {
             </div>
             <div className="space-y-4">
               <div className="w-16 h-16 bg-gradient-trust rounded-full flex items-center justify-center mx-auto shadow-trust">
-                <Phone className="w-8 h-8 text-white" />
+                <Icon icon="mdi:phone" className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold">24/7 Support</h3>
               <p className="text-muted-foreground">
